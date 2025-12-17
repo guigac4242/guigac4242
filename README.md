@@ -1,16 +1,27 @@
-## Hi there 👋
+## 👋 Olá, eu sou o Guilherme Cortez
 
-<!--
-**guigac4242/guigac4242** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Análise e Desenvolvimento de Sistemas (3º período)  
+💻 Em busca de estágio ou vaga júnior em Tecnologia da Informação  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Habilidades Técnicas
+- Lógica de Programação  
+- Programação Orientada a Objetos  
+- Git e GitHub  
+- SQL básico  
+- Pacote Office  
+
+---
+
+### 📂 Projetos
+Os repositórios abaixo fazem parte do meu aprendizado prático em TI, com foco em organização, lógica e boas práticas de desenvolvimento.
+
+---
+
+### 📫 Contato
+📧 Email: guiagracortez14@gmail.com  
+📱 Telefone: (21) 97673-8357  
+
+📧 Email: guiagracortez14@gmail.com  
+📱 Telefone: (21) 97673-8357  
